@@ -144,15 +144,15 @@ int main(void)
         GPIO4->PTOR = (1U << LED_BLUE_PIN);
         delay();
         GPIO4->PTOR = (1U << LED_BLUE_PIN);
-
+//
         /* Red LED ON -> Delay -> Red LED OFF */
         GPIO4->PTOR = (1U << LED_RED_PIN);
         delay();
         GPIO4->PTOR = (1U << LED_RED_PIN);
-
-        /* Green LED ON -> Delay -> Green LED OFF */
-        GPIO4->PTOR = (1U << LED_GREEN_PIN);
-        delay();
-        GPIO4->PTOR = (1U << LED_GREEN_PIN);
+//
+//        /* Green LED ON -> Delay -> Green LED OFF */
+//        GPIO4->PTOR = (1U << LED_GREEN_PIN);
+//        delay();
+//        GPIO4->PTOR = (1U << LED_GREEN_PIN);
     }
 }

@@ -300,7 +300,7 @@
 								<option id="com.crt.advproject.link.gcc.lto.1989319737" name="Enable Link-time optimization (-flto)" superClass="com.crt.advproject.link.gcc.lto"/>
 								<option id="com.crt.advproject.link.gcc.lto.optmization.level.2057314693" name="Link-time optimization level" superClass="com.crt.advproject.link.gcc.lto.optmization.level"/>
 								<option id="com.crt.advproject.link.manage.544715203" name="Manage linker script" superClass="com.crt.advproject.link.manage" value="true" valueType="boolean"/>
-								<option id="com.crt.advproject.link.script.28495100" name="Linker script" superClass="com.crt.advproject.link.script" value="&quot;NXP_MCXn236_bare_metal_Debug.ld&quot;" valueType="string"/>
+								<option id="com.crt.advproject.link.script.28495100" name="Linker script" superClass="com.crt.advproject.link.script" value="NXP_MCXn236_bare_metal_Debug.ld" valueType="string"/>
 								<option id="com.crt.advproject.link.scriptdir.1821463742" name="Script path" superClass="com.crt.advproject.link.scriptdir"/>
 								<option id="com.crt.advproject.link.crpenable.1008317985" name="Enable automatic placement of Code Read Protection field in image" superClass="com.crt.advproject.link.crpenable"/>
 								<option id="com.crt.advproject.link.flashconfigenable.1053508366" name="Enable automatic placement of Flash Configuration field in image" superClass="com.crt.advproject.link.flashconfigenable" value="true" valueType="boolean"/>
@@ -332,13 +332,29 @@
 							</tool>
 						</toolChain>
 					</folderInfo>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.107474221" name="peripherals.h" rcbsApplicability="disable" resourcePath="source/peripherals.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1002174708" name="fsl_lpflexcomm.h" rcbsApplicability="disable" resourcePath="drivers/fsl_lpflexcomm.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1004775907" name="fsl_spc.h" rcbsApplicability="disable" resourcePath="drivers/fsl_spc.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.2045764872" name="fsl_clock.h" rcbsApplicability="disable" resourcePath="drivers/fsl_clock.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.607772578" name="fsl_common.h" rcbsApplicability="disable" resourcePath="drivers/fsl_common.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1785692936" name="fsl_inputmux_connections.h" rcbsApplicability="disable" resourcePath="drivers/fsl_inputmux_connections.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1669641501" name="fsl_reset.h" rcbsApplicability="disable" resourcePath="drivers/fsl_reset.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1631682705" name="fsl_gpio.h" rcbsApplicability="disable" resourcePath="drivers/fsl_gpio.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1072909374" name="fsl_port.h" rcbsApplicability="disable" resourcePath="drivers/fsl_port.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1044718762" name="fsl_lpuart.h" rcbsApplicability="disable" resourcePath="drivers/fsl_lpuart.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1118053918" name="fsl_common_arm.h" rcbsApplicability="disable" resourcePath="drivers/fsl_common_arm.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.762381010" name="MCXN236_features.h" rcbsApplicability="disable" resourcePath="device/MCXN236_features.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1264522227" name="MCXN236_COMMON.h" rcbsApplicability="disable" resourcePath="device/MCXN236_COMMON.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.598343736" name="fsl_device_registers.h" rcbsApplicability="disable" resourcePath="device/fsl_device_registers.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1469337697" name="MCXN236.h" rcbsApplicability="disable" resourcePath="device/MCXN236.h" toolsToInvoke=""/>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.40005731" name="system_MCXN236.h" rcbsApplicability="disable" resourcePath="device/system_MCXN236.h" toolsToInvoke=""/>
 					<sourceEntries>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="CMSIS"/>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="board"/>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="component"/>
-						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="device"/>
-						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="drivers"/>
-						<entry excluding="led_blinky.c" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="source"/>
+						<entry excluding="MCXN236_COMMON.h|fsl_device_registers.h|MCXN236_features.h|MCXN236.h|periph1" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="device"/>
+						<entry excluding="fsl_spc.h|fsl_spc.c|fsl_reset.h|fsl_reset.c|fsl_port.h|fsl_lpuart.h|fsl_lpuart.c|fsl_lpflexcomm.h|fsl_lpflexcomm.c|fsl_inputmux_connections.h|fsl_gpio.h|fsl_gpio.c|fsl_common.h|fsl_common.c|fsl_common_arm.c|fsl_common_arm.h|fsl_clock.h|fsl_clock.c" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="drivers"/>
+						<entry excluding="00_rgb_led_blinky.c|peripherals.c|peripherals.h|led_blinky.c" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="source"/>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="startup"/>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="utilities"/>
 					</sourceEntries>
@@ -516,9 +532,9 @@
 								<option id="com.crt.advproject.gcc.specs.98611063" name="Specs" superClass="com.crt.advproject.gcc.specs" useByScannerDiscovery="false"/>
 								<option id="com.crt.advproject.gcc.config.1224255817" name="Obsolete (Config)" superClass="com.crt.advproject.gcc.config" useByScannerDiscovery="false"/>
 								<option id="com.crt.advproject.gcc.store.1977507315" name="Obsolete (Store)" superClass="com.crt.advproject.gcc.store" useByScannerDiscovery="false"/>
-								<option id="com.crt.advproject.gcc.exe.release.option.optimization.level.1038898173" superClass="com.crt.advproject.gcc.exe.release.option.optimization.level"/>
-								<option id="com.crt.advproject.gcc.exe.release.option.debugging.level.1111589544" superClass="com.crt.advproject.gcc.exe.release.option.debugging.level"/>
-								<option id="com.crt.advproject.gcc.exe.release.option.debugging.other.794078310" superClass="com.crt.advproject.gcc.exe.release.option.debugging.other"/>
+								<option id="com.crt.advproject.gcc.exe.release.option.optimization.level.1038898173" name="Optimization Level" superClass="com.crt.advproject.gcc.exe.release.option.optimization.level" useByScannerDiscovery="true"/>
+								<option id="com.crt.advproject.gcc.exe.release.option.debugging.level.1111589544" name="Debug Level" superClass="com.crt.advproject.gcc.exe.release.option.debugging.level" useByScannerDiscovery="false"/>
+								<option id="com.crt.advproject.gcc.exe.release.option.debugging.other.794078310" name="Other debugging flags" superClass="com.crt.advproject.gcc.exe.release.option.debugging.other" useByScannerDiscovery="false"/>
 								<inputType id="com.crt.advproject.compiler.input.605642292" superClass="com.crt.advproject.compiler.input"/>
 							</tool>
 							<tool id="com.crt.advproject.gas.exe.release.1338049669" name="MCU Assembler" superClass="com.crt.advproject.gas.exe.release">
@@ -545,8 +561,8 @@
 								<option id="com.crt.advproject.gas.specs.2122763987" name="Specs" superClass="com.crt.advproject.gas.specs"/>
 								<option id="com.crt.advproject.gas.config.1436754967" name="Obsolete (Config)" superClass="com.crt.advproject.gas.config"/>
 								<option id="com.crt.advproject.gas.store.1302558353" name="Obsolete (Store)" superClass="com.crt.advproject.gas.store"/>
-								<option id="com.crt.advproject.gas.debug.1280655191" superClass="com.crt.advproject.gas.debug"/>
-								<option id="com.crt.advproject.gas.option.debugging.other.904871349" superClass="com.crt.advproject.gas.option.debugging.other"/>
+								<option id="com.crt.advproject.gas.debug.1280655191" name="Debug level" superClass="com.crt.advproject.gas.debug"/>
+								<option id="com.crt.advproject.gas.option.debugging.other.904871349" name="Other debugging flags" superClass="com.crt.advproject.gas.option.debugging.other"/>
 								<inputType id="cdt.managedbuild.tool.gnu.assembler.input.658157672" superClass="cdt.managedbuild.tool.gnu.assembler.input"/>
 								<inputType id="com.crt.advproject.assembler.input.589830779" name="Additional Assembly Source Files" superClass="com.crt.advproject.assembler.input"/>
 							</tool>
@@ -640,7 +656,7 @@
 								<option id="com.crt.advproject.link.gcc.lto.optmization.level.1520727042" name="Link-time optimization level" superClass="com.crt.advproject.link.gcc.lto.optmization.level"/>
 								<option id="com.crt.advproject.link.fpu.723244476" name="Floating point" superClass="com.crt.advproject.link.fpu" value="com.crt.advproject.link.fpu.fpv5sp.hard" valueType="enumerated"/>
 								<option id="com.crt.advproject.link.manage.1395495593" name="Manage linker script" superClass="com.crt.advproject.link.manage" value="true" valueType="boolean"/>
-								<option id="com.crt.advproject.link.script.1884470323" name="Linker script" superClass="com.crt.advproject.link.script" value="&quot;NXP_MCXn236_bare_metal_Release.ld&quot;" valueType="string"/>
+								<option id="com.crt.advproject.link.script.1884470323" name="Linker script" superClass="com.crt.advproject.link.script" value="NXP_MCXn236_bare_metal_Release.ld" valueType="string"/>
 								<option id="com.crt.advproject.link.scriptdir.575320846" name="Script path" superClass="com.crt.advproject.link.scriptdir"/>
 								<option id="com.crt.advproject.link.crpenable.294905823" name="Enable automatic placement of Code Read Protection field in image" superClass="com.crt.advproject.link.crpenable"/>
 								<option id="com.crt.advproject.link.flashconfigenable.28969182" name="Enable automatic placement of Flash Configuration field in image" superClass="com.crt.advproject.link.flashconfigenable" value="true" valueType="boolean"/>
@@ -670,7 +686,7 @@
 								<option id="com.crt.advproject.miscellaneous.pvHeapLimit.65354212" name="Maximum extent of heap" superClass="com.crt.advproject.miscellaneous.pvHeapLimit"/>
 								<option id="com.crt.advproject.debugger.security.nonsecureimageenable.1478381685" name="Enable pre-programming of Non-Secure Image" superClass="com.crt.advproject.debugger.security.nonsecureimageenable"/>
 								<option id="com.crt.advproject.debugger.security.nonsecureimage.225418447" name="Non-Secure Project" superClass="com.crt.advproject.debugger.security.nonsecureimage"/>
-								<option id="com.crt.advproject.linkserver.debug.prevent.release.1163534710" superClass="com.crt.advproject.linkserver.debug.prevent.release"/>
+								<option id="com.crt.advproject.linkserver.debug.prevent.release.1163534710" name="Prevent Debugging" superClass="com.crt.advproject.linkserver.debug.prevent.release"/>
 							</tool>
 						</toolChain>
 					</folderInfo>
