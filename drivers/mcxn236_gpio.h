@@ -30,6 +30,9 @@ typedef struct {
  * 				 P1_20 - P1_23
  * 				 P3_3 - P3_5, P3_19
  *				 P5_8 - P5_9
+ * Do not modify the pin configuration registers associated with pins that are not available
+ * in your selected package.By default, these unbonded pins are set to the Disable state for
+ * lowest power consumption.
  */
 #define GPIO_PIN_NO_0			0
 #define GPIO_PIN_NO_1			1
@@ -85,6 +88,9 @@ typedef struct {
 #define RGB_RED_PIN                 GPIO_PIN_NO_18
 #define RGB_GREEN_PIN               GPIO_PIN_NO_19
 
+/* SW3 Pin Bit Masks on GPIO0 */
+#define SW3_PIN		                GPIO_PIN_NO_6
+
 
 
 /***************************************************************************************************************************
@@ -98,7 +104,16 @@ typedef struct {
  */
 void GPIO_PeripClkControl(GPIO_RegDef_t *pGPIOx, uint8_t EnorDi);
 void GPIO_Init(GPIO_Handle_t *pGPIOHandle);
-void GPIO_Toogle(GPIO_RegDef_t *pGPIOx, uint8_t PinNum);
+void GPIO_DeInit(GPIO_RegDef_t *pGPIOx);
+void GPIO_Reset(GPIO_RegDef_t *pGPIOx);
+void GPIO_TooglePin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber);
+void GPIO_TooglePort(GPIO_RegDef_t *pGPIOx, uint32_t Mask);
+void GPIO_WriteToPin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber, uint8_t Output);
+void GPIO_WriteToPort(GPIO_RegDef_t *pGPIOx, uint32_t Mask);
+uint8_t GPIO_ReadFromPin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber);
+uint32_t GPIO_ReadFromPort(GPIO_RegDef_t *pGPIOx);
+
+
 
 
 

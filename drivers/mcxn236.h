@@ -482,6 +482,10 @@ typedef struct {
 #define SYSCON0_S               ((SYSCON_RegDef_t *) SYSCON0_S_BASE)
 #define SYSCON0                 ((SYSCON_RegDef_t *) SYSCON0_S_BASE)
 
+static inline SYSCON_RegDef_t *SYSCON_GetSyscon(const void *pPeriph)
+{
+    return ((uintptr_t)pPeriph & TRUSTZONE_SEC_ALIAS_BIT) ? SYSCON0_S : SYSCON0_NS;
+}
 
 /* ============================================================================
  * GPIO PERIPHERAL REGISTER MAP STRUCTURE
@@ -569,12 +573,12 @@ typedef struct {
 #define PORT5_S                     ((PORT_RegDef_t *) PORT5_S_BASEADDR)
 
 
-#define HIGH 	1
-#define LOW 	0
-#define SET 	HIGH
-#define CLEAR 	LOW
-#define ENABLE	HIGH
-#define DISABLE	LOW
+#define HIGH 						(1U)
+#define LOW 						(0U)
+#define SET 						HIGH
+#define CLEAR 						LOW
+#define ENABLE						SET
+#define DISABLE						CLEAR
 
 
 #include <mcxn236_gpio.h>
