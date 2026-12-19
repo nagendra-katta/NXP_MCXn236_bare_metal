@@ -332,6 +332,9 @@
 							</tool>
 						</toolChain>
 					</folderInfo>
+					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.400584959" name="01_rgb_led_blinky_driver.c" rcbsApplicability="disable" resourcePath="source/01_rgb_led_blinky_driver.c" toolsToInvoke="com.crt.advproject.gcc.exe.debug.1732449277.628870742">
+						<tool id="com.crt.advproject.gcc.exe.debug.1732449277.628870742" name="MCU C Compiler" superClass="com.crt.advproject.gcc.exe.debug.1732449277"/>
+					</fileInfo>
 					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.107474221" name="peripherals.h" rcbsApplicability="disable" resourcePath="source/peripherals.h" toolsToInvoke=""/>
 					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1002174708" name="fsl_lpflexcomm.h" rcbsApplicability="disable" resourcePath="drivers/fsl_lpflexcomm.h" toolsToInvoke=""/>
 					<fileInfo id="com.crt.advproject.config.exe.debug.2134497012.1004775907" name="fsl_spc.h" rcbsApplicability="disable" resourcePath="drivers/fsl_spc.h" toolsToInvoke=""/>
@@ -354,7 +357,7 @@
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="component"/>
 						<entry excluding="MCXN236_COMMON.h|fsl_device_registers.h|MCXN236_features.h|MCXN236.h|periph1" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="device"/>
 						<entry excluding="fsl_spc.h|fsl_spc.c|fsl_reset.h|fsl_reset.c|fsl_port.h|fsl_lpuart.h|fsl_lpuart.c|fsl_lpflexcomm.h|fsl_lpflexcomm.c|fsl_inputmux_connections.h|fsl_gpio.h|fsl_gpio.c|fsl_common.h|fsl_common.c|fsl_common_arm.c|fsl_common_arm.h|fsl_clock.h|fsl_clock.c" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="drivers"/>
-						<entry excluding="00_rgb_led_blinky.c|peripherals.c|peripherals.h|led_blinky.c" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="source"/>
+						<entry excluding="01_rgb_led_blinky_driver.c|00_rgb_led_blinky.c|peripherals.c|peripherals.h|led_blinky.c" flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="source"/>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="startup"/>
 						<entry flags="LOCAL|VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="utilities"/>
 					</sourceEntries>
