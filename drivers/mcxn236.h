@@ -52,7 +52,6 @@
 #define LPCAC_NS_BASEADDR                    FLASH_NS_BASEADDR
 #define LPCAC_S_BASEADDR                     FLASH_S_BASEADDR
 
-#define TRUSTZONE_SEC_ALIAS_BIT     (1UL << 28)
 /* ============================================================================
  * 2. Peripheral Bridge Base Addresses
  * ============================================================================ */
@@ -482,11 +481,6 @@ typedef struct {
 #define SYSCON0_S               ((SYSCON_RegDef_t *) SYSCON0_S_BASE)
 #define SYSCON0                 ((SYSCON_RegDef_t *) SYSCON0_S_BASE)
 
-static inline SYSCON_RegDef_t *SYSCON_GetSyscon(const void *pPeriph)
-{
-    return ((uintptr_t)pPeriph & TRUSTZONE_SEC_ALIAS_BIT) ? SYSCON0_S : SYSCON0_NS;
-}
-
 /* ============================================================================
  * GPIO PERIPHERAL REGISTER MAP STRUCTURE
  * ============================================================================ */
@@ -581,6 +575,7 @@ typedef struct {
 #define DISABLE						CLEAR
 
 
+#include <mcxn236_syscon.h>
 #include <mcxn236_gpio.h>
 #include <mcxn236_port.h>
 

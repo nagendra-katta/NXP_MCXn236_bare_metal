@@ -72,8 +72,8 @@ typedef struct {
  * @GPIO_PinDirection
  *
  */
-#define GPIO_Directio_IN			0		// Input (reset state)
-#define GPIO_Directio_OUT			1		// General purpose output mode
+#define GPIO_Direction_IN			0		// Input (reset state)
+#define GPIO_Direction_OUT			1		// General purpose output mode
 
 
 /*
@@ -103,7 +103,8 @@ typedef struct {
  * Clock Enable or Disable to the given GPIO port base address
  */
 void GPIO_PeripClkControl(GPIO_RegDef_t *pGPIOx, uint8_t EnorDi);
-void GPIO_Init(GPIO_Handle_t *pGPIOHandle);
+void GPIO_PinInit(GPIO_Handle_t *pGPIOHandle);
+void GPIO_MultiPinInit(GPIO_Handle_t *pGPIOHandle, uint32_t PinMask);
 void GPIO_DeInit(GPIO_RegDef_t *pGPIOx);
 void GPIO_Reset(GPIO_RegDef_t *pGPIOx);
 void GPIO_TooglePin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber);

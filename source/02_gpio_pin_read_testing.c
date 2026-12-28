@@ -73,28 +73,28 @@ PORT_Handle_t SW3_PORT_handle;
 void GPIO_SW3_Inits(){
 
 	SW3_GPIO_handle.pGPIOx = GPIO0_S;
-	SW3_GPIO_handle.GPIO_PinConfig_t.GPIO_PinDirection = GPIO_Directio_IN;
+	SW3_GPIO_handle.GPIO_PinConfig_t.GPIO_PinDirection = GPIO_Direction_IN;
 	SW3_GPIO_handle.GPIO_PinConfig_t.GPIO_PinInitialOutput = GPIO_Pin_Set;
 
 	SW3_GPIO_handle.GPIO_PinConfig_t.GPIO_PinNumber = SW3_PIN;
-	GPIO_Init(&SW3_GPIO_handle);
+	GPIO_PinInit(&SW3_GPIO_handle);
 
 }
 
 void GPIO_RGB_Inits(){
 
 	RGB_GPIO_handle.pGPIOx = GPIO4_S;
-	RGB_GPIO_handle.GPIO_PinConfig_t.GPIO_PinDirection = GPIO_Directio_OUT;
+	RGB_GPIO_handle.GPIO_PinConfig_t.GPIO_PinDirection = GPIO_Direction_OUT;
 	RGB_GPIO_handle.GPIO_PinConfig_t.GPIO_PinInitialOutput = GPIO_Pin_Set;
 
 	RGB_GPIO_handle.GPIO_PinConfig_t.GPIO_PinNumber = RGB_RED_PIN;
-	GPIO_Init(&RGB_GPIO_handle);
+	GPIO_PinInit(&RGB_GPIO_handle);
 
 	RGB_GPIO_handle.GPIO_PinConfig_t.GPIO_PinNumber = RGB_GREEN_PIN;
-	GPIO_Init(&RGB_GPIO_handle);
+	GPIO_PinInit(&RGB_GPIO_handle);
 
 	RGB_GPIO_handle.GPIO_PinConfig_t.GPIO_PinNumber = RGB_BLUE_PIN;
-	GPIO_Init(&RGB_GPIO_handle);
+	GPIO_PinInit(&RGB_GPIO_handle);
 
 }
 
@@ -104,13 +104,13 @@ void PORT_RGB_Inits(){
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinMux = PORT_MUX_GPIO;
 
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = RGB_RED_PIN;
-	PORT_Init(&RGB_PORT_handle);
+	PORT_PinInit(&RGB_PORT_handle);
 
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = RGB_GREEN_PIN;
-	PORT_Init(&RGB_PORT_handle);
+	PORT_PinInit(&RGB_PORT_handle);
 
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = RGB_BLUE_PIN;
-	PORT_Init(&RGB_PORT_handle);
+	PORT_PinInit(&RGB_PORT_handle);
 }
 
 
@@ -121,7 +121,7 @@ void PORT_SW3_Inits(){
 	SW3_PORT_handle.PORT_PinConfig_t.PORT_InputBuffer = PORT_IBE_ENABLE;
 
 	SW3_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = SW3_PIN;
-	PORT_Init(&SW3_PORT_handle);
+	PORT_PinInit(&SW3_PORT_handle);
 
 }
 

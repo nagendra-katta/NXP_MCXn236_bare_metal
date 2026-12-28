@@ -74,13 +74,13 @@ void GPIO4_RGB_Inits(){
 
 
 	GPIO4_handle.GPIO_PinConfig_t.GPIO_PinNumber = RGB_RED_PIN;
-	GPIO_Init(&GPIO4_handle);
+	GPIO_PinInit(&GPIO4_handle);
 
 	GPIO4_handle.GPIO_PinConfig_t.GPIO_PinNumber = RGB_GREEN_PIN;
-	GPIO_Init(&GPIO4_handle);
+	GPIO_PinInit(&GPIO4_handle);
 
 	GPIO4_handle.GPIO_PinConfig_t.GPIO_PinNumber = RGB_BLUE_PIN;
-	GPIO_Init(&GPIO4_handle);
+	GPIO_PinInit(&GPIO4_handle);
 
 }
 
@@ -92,13 +92,13 @@ void PORT4_RGB_Inits(){
 
 
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = RGB_RED_PIN;
-	PORT_Init(&RGB_PORT_handle);
+	PORT_PinInit(&RGB_PORT_handle);
 
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = RGB_GREEN_PIN;
-	PORT_Init(&RGB_PORT_handle);
+	PORT_PinInit(&RGB_PORT_handle);
 
 	RGB_PORT_handle.PORT_PinConfig_t.PORT_PinNumber = RGB_BLUE_PIN;
-	PORT_Init(&RGB_PORT_handle);
+	PORT_PinInit(&RGB_PORT_handle);
 }
 
 

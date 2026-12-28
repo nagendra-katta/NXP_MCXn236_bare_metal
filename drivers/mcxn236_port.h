@@ -145,7 +145,9 @@ typedef struct {
 
 
 void PORT_PeripClkControl(PORT_RegDef_t *pPORTx, uint8_t EnorDi);
-void PORT_Init(PORT_Handle_t *pPORTHandle);
+void PORT_Reset(PORT_RegDef_t *pPORTx);
+void PORT_PinInit(PORT_Handle_t *pPORTHandle);
+void PORT_MultiPinInit(PORT_Handle_t *pPORTHandle, uint32_t pinMask);
 
 
 
